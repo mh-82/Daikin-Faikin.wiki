@@ -9,27 +9,27 @@ GND - GND pin 6 or 7
 34(RX) - TX pin 4
 5v - Not Used
 
-S403 Pinout:
-![S403-pinout](https://github.com/user-attachments/assets/18c9ed34-f445-4045-a3ef-d0708cb76f39)
+### S403 Pinout:
+<img src="https://github.com/user-attachments/assets/18c9ed34-f445-4045-a3ef-d0708cb76f39" width="500">
 
-JST-HX connector with cut ribbon:
-![connector-cut|20%](https://github.com/user-attachments/assets/111855ac-0c5c-4da7-849f-4c61e2ff043b)
+### JST-HX connector with cut ribbon:
+<img src="https://github.com/user-attachments/assets/111855ac-0c5c-4da7-849f-4c61e2ff043b" width="500">
 
+### Dupont cable to HST-HX:
+<img src="https://github.com/user-attachments/assets/3aa6e6a2-bbc8-4ed4-b9cf-4d12ccbc9284" width="500">
 
-Dupont cable to HST-HX:
-![connector-wired](https://github.com/user-attachments/assets/3aa6e6a2-bbc8-4ed4-b9cf-4d12ccbc9284)
+### Faikin wired:
+<img src="https://github.com/user-attachments/assets/7c0c8390-8034-4d2f-9e1b-b5e7b073f91e" width="500">
 
-Faikin wired:
-![faikin-wired](https://github.com/user-attachments/assets/7c0c8390-8034-4d2f-9e1b-b5e7b073f91e)
+### Faikin wired bottom:
+<img src="https://github.com/user-attachments/assets/0e9c2c66-dfee-432a-83cc-aee6daa8ab22" width="500">
 
-Faikin wired bottom:
-![faikin-bottom-wired](https://github.com/user-attachments/assets/0e9c2c66-dfee-432a-83cc-aee6daa8ab22)
+### S403 plugged in:
+<img src="https://github.com/user-attachments/assets/49703eb6-2178-4590-ab58-2fa226964b8a" width="500">
 
-S403 plugged in:
-![S403-plugged](https://github.com/user-attachments/assets/49703eb6-2178-4590-ab58-2fa226964b8a)
+### Alternative using precrimped connectors:
+<img src="https://github.com/user-attachments/assets/9a3738d3-85a6-4602-b64b-30a405f0efb9" width="500">
 
-Alternative using precrimped connectors:
-![JST-HX precrimped](https://github.com/user-attachments/assets/9a3738d3-85a6-4602-b64b-30a405f0efb9)
 
 Search Amazon for:
 

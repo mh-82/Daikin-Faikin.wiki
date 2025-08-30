@@ -1,5 +1,3 @@
-Welcome to the Daikin-Faikin wiki!
-
 More detailed collection on how to wire Faikin modules into Daikin ductless indoor units.
 
 Direct connection on S403 using:

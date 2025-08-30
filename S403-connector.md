@@ -15,7 +15,7 @@ S403 Pinout:
 ![S403-pinout](https://github.com/user-attachments/assets/18c9ed34-f445-4045-a3ef-d0708cb76f39)
 
 JST-HX connector with cut ribbon:
-![connector-cut](https://github.com/user-attachments/assets/111855ac-0c5c-4da7-849f-4c61e2ff043b)
+![connector-cut|20%](https://github.com/user-attachments/assets/111855ac-0c5c-4da7-849f-4c61e2ff043b)
 
 
 Dupont cable to HST-HX:

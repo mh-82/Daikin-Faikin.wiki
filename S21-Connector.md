@@ -1,0 +1,1 @@
+Straight 1:1 connection looking from the top of your Faikin module where you see the pin numbers-
